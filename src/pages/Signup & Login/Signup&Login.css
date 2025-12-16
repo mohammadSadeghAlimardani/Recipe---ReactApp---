@@ -1,0 +1,81 @@
+/* ==================== Signup && Login ==================== */
+
+.signup,
+.login {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(
+            rgba(255, 255, 255, 0.85),
+            rgba(255, 255, 255, 0.85)
+        ),
+        url("../../assets/images/signup-background.jpg") 50% 50% / cover;
+}
+.signup-center,
+.login-center {
+    padding: 2rem 0;
+}
+.signup-center header,
+.login-center header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+.signup-center header svg,
+.login-center header svg {
+    font-size: 2.5rem;
+    color: #27320c;
+}
+.signup-center header h1,
+.login-center header h1 {
+    font-weight: bold;
+    text-transform: capitalize;
+    color: #27320c;
+}
+.signup-center p,
+.login-center p {
+    margin-bottom: 1rem;
+    color: #27320c;
+}
+.signup-center .input-row,
+.login-center .input-row {
+    margin-bottom: 1.5rem;
+}
+.signup-center .input-row input,
+.login-center .input-row input {
+    padding: 1rem 1.25rem;
+    border: 1px solid #cdcdcd;
+    border-radius: 2rem;
+}
+@media screen and (max-width: 480px) {
+    .signup-center .input-row input,
+    .login-center .input-row input {
+        width: calc(100% - 2.5rem);
+    }
+}
+.signup-center .input-row input:focus,
+.login-center .input-row input:focus {
+    outline: none;
+    box-shadow: 0 0 8px 2px var(--secondary-300);
+}
+.signup-center .input-row input::placeholder,
+.login-center .input-row input::placeholder {
+    font-family: "WorkSans-Regular";
+}
+@media screen and (max-width: 480px) {
+    .signup-center .signup-btn,
+    .login-center .signup-btn {
+        width: 100%;
+        border-radius: 2rem;
+    }
+}
+.signup-center section,
+.login-center section {
+    margin-top: 2rem;
+    line-height: 1.4;
+}
+.signup-center section a,
+.login-center section a {
+    color: var(--primary-500);
+    text-decoration: underline;
+}

@@ -1,0 +1,83 @@
+/* ======================= */
+/* ==== Global Styles ==== */
+/* ======================= */
+
+@font-face {
+    font-family: "WorkSans-Regular";
+    src: url("./assets/fonts/WorkSans-Regular.ttf") format("truetype");
+}
+@font-face {
+    font-family: "OpenSans-Regular";
+    src: url("./assets/fonts/OpenSans-Regular.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Roboto-Regular";
+    src: url("./assets/fonts/Roboto-Regular.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Exo2-Regular";
+    src: url("./assets/fonts/Exo2-Regular.ttf") format("truetype");
+}
+body {
+    background-color: #fefdf5;
+    font-family: "WorkSans-Regular";
+}
+body button {
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+    border: 0;
+    font-family: "WorkSans-Regular";
+    font-size: 1rem;
+}
+.btn.btn-success {
+    color: white;
+    background-color: var(--success-500);
+}
+.btn.btn-success:hover {
+    background-color: var(--success-600);
+}
+.btn.btn-primary {
+    color: white;
+    background-color: var(--primary-500);
+}
+.btn.btn-primary:hover {
+    color: white;
+    background-color: var(--primary-600);
+}
+.btn.btn-cream {
+    color: black;
+    background-color: #e3ebd6;
+}
+.btn.btn-cream:hover {
+    color: black;
+    background-color: rgb(222, 230, 209);
+}
+
+.btn.btn-orange {
+    color: white;
+    background-color: orange;
+}
+.btn.btn-orange:hover {
+    color: white;
+    background-color: #ea780f;
+}
+
+.section-title h2 {
+    text-transform: capitalize;
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+    font-weight: bold;
+}
+.section-title p {
+    margin-bottom: 1.5rem;
+}
+
+.loading {
+    margin: 4rem 0;
+}
+
+p {
+    line-height: 1.4;
+}

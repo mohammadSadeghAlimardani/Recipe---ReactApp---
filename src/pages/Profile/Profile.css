@@ -1,0 +1,86 @@
+/* ==================== Profile ==================== */
+
+/* ==== Global Profile Styles */
+
+.profile-center section h3 {
+    font-weight: bold;
+    margin-bottom: 2rem;
+    text-transform: capitalize;
+    font-size: 1.5rem;
+}
+
+/* styles */
+
+.profile-center {
+    padding-top: 7rem;
+    padding-bottom: 2rem;
+}
+.profile-center section.user-details {
+    margin-bottom: 2rem;
+}
+.profile-center section.user-details label {
+    display: block;
+    margin-bottom: 0.5rem;
+    text-transform: capitalize;
+}
+.profile-center section.user-details input {
+    width: calc(100% - 2.5rem);
+    padding: 1rem 1.25rem;
+    border-bottom-right-radius: 0;
+    border-top-right-radius: 0;
+    background-color: white;
+}
+.profile-center section.followers {
+    margin-bottom: 2rem;
+}
+.profile-center section.followers article {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+}
+.profile-center section.followers article span {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.profile-center section.followers article span img {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+}
+.profile-center section.followers article span h4 {
+    text-transform: capitalize;
+    font-weight: bold;
+}
+.profile-center section.saved-recipes article {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+.profile-center section.saved-recipes article img {
+    width: 6rem;
+    height: 6rem;
+    border-radius: 50%;
+}
+.profile-center section.saved-recipes article h4 {
+    color: #757d5e;
+}
+.profile-center section.saved-recipes article h3 {
+    text-transform: uppercase;
+    margin: 0.5rem 0;
+    color: black;
+}
+.profile-center section.saved-recipes article ul {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.profile-center section.saved-recipes article li {
+    background-color: #e3e3e3;
+    color: black;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    text-transform: capitalize;
+}

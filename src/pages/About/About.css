@@ -1,0 +1,15 @@
+/* ==================== About ==================== */
+
+.about-center {
+    padding-top: 7rem;
+}
+.about-center h1 {
+    margin-bottom: 1rem;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: #27320c;
+}
+.about-center p {
+    line-height: 1.4;
+    color: #27320c;
+}

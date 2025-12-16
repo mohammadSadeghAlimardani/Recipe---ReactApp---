@@ -1,0 +1,33 @@
+/* ==================== */
+/* ==== RecipeCard ==== */
+/* ==================== */
+.recipe-card {
+    background-color: white;
+    border-radius: 0.5rem;
+    padding: 1.25rem;
+    padding-bottom: 2rem;
+    box-shadow: 0 0 8px 2px var(--light-600);
+}
+.recipe-card img {
+    width: 100%;
+    height: 16rem;
+}
+.recipe-card h3 {
+    font-weight: bold;
+    text-transform: capitalize;
+    margin: 1rem 0;
+}
+.recipe-card ul {
+    display: flex;
+    align-items: center;
+    gap: 1.75rem;
+    margin-bottom: 2rem;
+}
+.recipe-card ul li {
+    text-align: center;
+}
+.recipe-card ul li img {
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-bottom: 0.25rem;
+}

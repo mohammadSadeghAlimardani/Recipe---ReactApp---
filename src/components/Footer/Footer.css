@@ -1,0 +1,11 @@
+.footer {
+    background-color: var(--primary-900);
+}
+.footer-center {
+    padding: 1rem 0;
+}
+.footer-center p {
+    color: white;
+    text-transform: capitalize;
+    text-align: center;
+}

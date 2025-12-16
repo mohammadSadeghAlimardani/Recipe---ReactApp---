@@ -1,0 +1,38 @@
+/* ============== */
+/* ==== Hero ==== */
+/* ============== */
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("../../assets/images/hero-desktop.jpg") 50% 50% / cover;
+    display: grid;
+    place-items: center;
+    text-align: center;
+}
+.hero .hero-center h2 {
+    color: white;
+    font-size: 2.5rem;
+}
+.hero .hero-center h2 span {
+    color: #f9aa00;
+}
+.hero .hero-center p {
+    color: var(--secondary-300);
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+@media screen and (max-width: 640px) {
+    .hero {
+        background: url("../../assets/images/hero-mobile.jpg") 50% 50% / cover;
+    }
+}
+@media screen and (max-width: 640px) {
+    .hero .hero-center h2 {
+        font-size: 1.5rem;
+    }
+    .hero .hero-center p {
+        font-size: 0.87rem;
+    }
+}

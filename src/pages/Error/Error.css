@@ -1,0 +1,17 @@
+/* ==================== Error ==================== */
+.error {
+    display: grid;
+    place-items: center;
+}
+.error img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 2rem;
+}
+.error p {
+    margin-bottom: 2rem;
+}
+.error p a {
+    text-transform: capitalize;
+    text-decoration: underline;
+}

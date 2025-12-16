@@ -1,0 +1,101 @@
+/* ==================== Recipe ==================== */
+
+/* ==== Global Recipe Styles */
+
+.recipe-center section h3 {
+    font-weight: bold;
+    margin-bottom: 2rem;
+    text-transform: capitalize;
+    font-size: 1.5rem;
+}
+
+/* styles */
+
+.recipe-center {
+    padding-top: 7rem;
+    padding-bottom: 2rem;
+}
+.recipe-center h1 {
+    margin-bottom: 2rem;
+}
+.recipe-center button.bookmark {
+    font-size: 2.5rem;
+}
+.recipe-center header {
+    margin: 2.5rem 0;
+    display: flex;
+    gap: 2rem;
+}
+@media screen and (max-width: 567px) {
+    .recipe-center header {
+        flex-direction: column;
+    }
+}
+.recipe-center header section.nutritions > div {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 0.75rem;
+    border-radius: 2rem;
+    box-shadow: 0 0 8px 2px var(--light-600);
+    margin-bottom: 1rem;
+    background-color: white;
+}
+.recipe-center header section.nutritions > div span {
+    width: 3rem;
+    height: 3rem;
+    background-color: white;
+    box-shadow: 0 0 8px 2px var(--light-600);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+.recipe-center header section.nutritions > div div h4 {
+    text-transform: capitalize;
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+}
+.recipe-center header section.nutritions > div div h5 {
+    color: var(--light-900);
+}
+.recipe-center header img {
+    width: 20rem;
+    height: 20rem;
+    border-radius: 50%;
+}
+@media screen and (max-width: 567px) {
+    .recipe-center header img {
+        width: 100%;
+        height: 100%;
+    }
+}
+.recipe-center section.chef {
+    margin-bottom: 2rem;
+}
+.recipe-center section.chef img {
+    width: 30rem;
+    height: 20rem;
+}
+.recipe-center section.chef h4 {
+    margin-top: 0.5rem;
+    text-transform: capitalize;
+}
+.recipe-center > button.toggle-follow-chef {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+.recipe-center section.ingredients ul,
+.recipe-center section.instructions ul {
+    margin-bottom: 2rem;
+}
+.recipe-center section.ingredients ul li,
+.recipe-center section.instructions ul li {
+    color: var(--light-900);
+    margin: 0.75rem 0;
+}
+.recipe-center section.instructions ul li h4 {
+    margin-bottom: 0.25rem;
+    text-transform: uppercase;
+    color: var(--secondary-600);
+    font-weight: bold;
+}

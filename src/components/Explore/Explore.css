@@ -1,0 +1,42 @@
+/* ================= */
+/* ==== Explore ==== */
+/* ================= */
+
+.explore-center {
+    text-align: center;
+    padding: 2rem 0;
+}
+.explore-center form {
+    justify-self: center;
+    padding: 0.25rem;
+    width: calc(75% - 0.5rem);
+    border-radius: 1rem;
+    display: flex;
+    gap: 0;
+    box-shadow: 0 0 8px 2px var(--secondary-300);
+}
+@media screen and (max-width: 567px) {
+    .explore-center form {
+        width: calc(100% - 0.5rem);
+    }
+}
+.explore-center form input {
+    width: 100%;
+    padding: 1rem 1.25rem;
+    border-bottom-right-radius: 0;
+    border-top-right-radius: 0;
+    box-shadow: none;
+}
+.explore-center form input:focus {
+    outline: none;
+}
+.explore-center form input::placeholder {
+    font-family: "WorkSans-Regular";
+}
+.explore-center form button {
+    border-radius: 1rem;
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+    color: var(--success-500);
+    font-size: 1.25rem;
+}
