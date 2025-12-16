@@ -19,7 +19,7 @@
     src: url("./assets/fonts/Exo2-Regular.ttf") format("truetype");
 }
 body {
-    background-color: #fefdf5;
+    background-color: rgba(254, 253, 245, 0.5);
     font-family: "WorkSans-Regular";
 }
 body button {

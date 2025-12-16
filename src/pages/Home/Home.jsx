@@ -8,6 +8,7 @@ import Loading from "../../components/Loading/Loading";
 import Alert from "../../components/Alert/Alert";
 import Footer from "../../components/Footer/Footer";
 import TrendRecipe from "../../components/TrendRecipe/TrendRecipe";
+import FAQs from "../../components/FAQs/FAQs";
 
 const getRecipesURL = "https://6927530726e7e41498fddf69.mockapi.io/recipes";
 
@@ -70,6 +71,7 @@ const Home = () => {
                     setSearchValue={setSearchValue}
                 />
                 <Loading />
+                <FAQs />
                 <Footer />
             </>
         );
@@ -88,6 +90,7 @@ const Home = () => {
                     errorStatusCode={error.status}
                     errorMessage={error.message}
                 />
+                <FAQs />
                 <Footer />
             </>
         );
@@ -100,6 +103,7 @@ const Home = () => {
                 <TrendRecipe trendRecipe={trendRecipe} />
                 <Explore setSearchValue={setSearchValue} />
                 <RecipesContainer recipes={recipes} />
+                <FAQs />
                 <Footer />
             </>
         );
@@ -112,6 +116,7 @@ const Home = () => {
             <Explore setSearchValue={setSearchValue} />
             <RecipesContainer title="popular" recipes={pouplarRecipes} />
             <RecipesContainer title="latest" recipes={latestRecipes} />
+            <FAQs />
             <Footer />
         </>
     );

@@ -1,0 +1,35 @@
+.single-question {
+    padding: 1rem 0;
+}
+.single-question header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+.single-question header h4 {
+    font-weight: bold;
+}
+.single-question header button {
+    transition: all 0.5s;
+}
+.single-question header button.rotated {
+    transform: rotate(180deg);
+}
+.single-question .separate-border {
+    margin-top: 1rem;
+    width: 100%;
+    height: 2px;
+    background-color: var(--light-700);
+}
+.single-question p {
+    opacity: 0;
+    height: 0;
+    transform: translateY(-10%);
+    transition: all 0.5s;
+}
+.single-question p.show-answer {
+    opacity: 1;
+    height: 100%;
+    transform: translateY(0);
+}
